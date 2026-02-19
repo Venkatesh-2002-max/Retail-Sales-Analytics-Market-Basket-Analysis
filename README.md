@@ -1,4 +1,3 @@
-cat > README.md << 'EOF'
 # Retail Sales Analytics & Market Basket Analysis
 
 This repository contains a complete end-to-end Retail Analytics project designed to transform raw transaction data into actionable business intelligence.
