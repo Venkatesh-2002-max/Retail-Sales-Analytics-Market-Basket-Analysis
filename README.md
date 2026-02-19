@@ -63,13 +63,3 @@ python code/rfm_marketbasket_pipeline.py
 Click Refresh to import the newly generated CSVs from the outputs/ folder.<br>
 📊 Data Outputs ReferenceFileDescriptionrfm_customer_segments.csvRFM scores and designated segment labels.powerbi_final_sales_data.csvTransformed dataset optimized for BI tools.market_basket_strong_rules.csvRules with Support, Confidence, and Lift metrics.<br>
 ⚙️ AutomationThe pipeline is designed for weekly execution. On Windows, this is managed via Task Scheduler, pointing to the rfm_marketbasket_pipeline.py script to ensure the dashboard reflects the most recent transactions.
-<br>👨‍💻 AuthorVenkatesh P MCA Student & Data Enthusiast <br>
-### Next Steps
-Once you've run the command above, you can verify it by typing `cat README.md` or simply push it to your repository:
-
-``` bash
-git add README.md
-git commit -m "docs: add professional README"
-git push
-
-```
